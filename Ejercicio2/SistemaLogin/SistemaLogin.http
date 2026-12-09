@@ -1,0 +1,6 @@
+@SistemaLogin_HostAddress = http://localhost:5159
+
+GET {{SistemaLogin_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
